@@ -1,0 +1,18 @@
+== 1/3 generate pages ==
+GENERATE: OK spaces=6 pages=8 dist=/home/hatch/workspace/goals/20/hidden_files/bid-optimize-20261127/3047-build/dist
+== 2/3 pytest ==
+.........                                                                [100%]
+9 passed in 7.17s
+== 3/3 MANIFEST check ==
+./.github/workflows/ci.yml: OK
+./ACCEPTANCE-EVIDENCE.md: OK
+./README.md: OK
+./mock/spaces.json: OK
+./scripts/generate_pages.py: OK
+./scripts/mutation_check.py: OK
+./setup.sh: OK
+./tests/conftest.py: OK
+./tests/test_e2e.py: OK
+./tests/test_generate.py: OK
+./web/spaces.js: OK
+SELFTEST: PASS

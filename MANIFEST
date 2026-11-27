@@ -1,0 +1,11 @@
+5758ee769fa8d6d26d1ca767c05e45fbcae6be302f720d3fe44eb4ccbe4c1858  ./.github/workflows/ci.yml
+9e6f3a381c95c18b6f189f1aa5a2d1a374a680679392a5ad0224ec73b5b3d001  ./ACCEPTANCE-EVIDENCE.md
+6850423c8d395c19bc0b77f5f3506706e998cc04db525172f399fd6b87aceb70  ./README.md
+e71553235f51303677abc4f2b882db6f17c9fa02ebb1ade26bafe40325f61b2f  ./mock/spaces.json
+94ed89d882f9cfa4a2d856be6a9fb82d29170307a310fa3e57d63bad359f4073  ./scripts/generate_pages.py
+b69e6928632562de1dba97e725388fe048be7a25c59866e928f1d9133e1c7417  ./scripts/mutation_check.py
+c653e6da154d343fef65dd009c188e3fd400a563b5d6fe45a7565c32cd2cab26  ./setup.sh
+16d05f2fcfd2c0d1d26b13d960efe9f6d610d06106a2348e48fb2c3c46c731d9  ./tests/conftest.py
+4703aaea935e8fb0374d16f9a9928a0846b9fc8c28bbecb287e19bac83c8c7c4  ./tests/test_e2e.py
+b84e36f42ab08f7a6f971ebf205bdf0518c6acd29f007ad853a03853b89b8d1a  ./tests/test_generate.py
+03bbe6cc365af8ee84df4ca53eb17328765cd24503915cb182ead09c4314beba  ./web/spaces.js

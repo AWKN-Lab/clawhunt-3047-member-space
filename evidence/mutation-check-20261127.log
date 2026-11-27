@@ -1,0 +1,5 @@
+A-phase: 9 passed in 8.99s
+B-phase returncode: 1
+B-phase failed as expected: True
+C-phase: 9 passed in 7.92s
+MUTATION CHECK: PASS (spaces.js sha256 unchanged 03bbe6cc365af8ee...)
